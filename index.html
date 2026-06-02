@@ -1,0 +1,61 @@
+<!-- =========================
+HTML — CodePen (HTML)
+Tema: Agro Forte, Futuro Sustentável
+========================= -->
+
+<div id="game">
+  <header>
+    <h1>🌱 Agro Forte: Futuro Sustentável</h1>
+    <p>
+      Produza alimentos, use tecnologia e preserve o meio ambiente!
+    </p>
+  </header>
+
+  <section class="hud">
+    <div class="card">
+      <h3>💰 Recursos</h3>
+      <span id="money">100</span>
+    </div>
+
+    <div class="card">
+      <h3>🌾 Produção</h3>
+      <span id="food">0</span>
+    </div>
+
+    <div class="card">
+      <h3>🌳 Meio Ambiente</h3>
+      <span id="nature">100</span>
+    </div>
+
+    <div class="card">
+      <h3>📅 Ano</h3>
+      <span id="year">1</span>
+    </div>
+  </section>
+
+  <main>
+    <div class="actions">
+      <button onclick="plant()">🌱 Plantar</button>
+      <button onclick="technology()">🤖 Investir em Tecnologia</button>
+      <button onclick="preserve()">🌳 Preservar Natureza</button>
+      <button onclick="advanceYear()">⏭️ Avançar Ano</button>
+    </div>
+
+    <div class="farm-area">
+      <div id="farm"></div>
+    </div>
+
+    <div class="message-box">
+      <h2>📢 Eventos</h2>
+      <p id="message">
+        Bem-vindo ao futuro do agro sustentável!
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      Agro Forte • Tecnologia • Produção • Sustentabilidade
+    </p>
+  </footer>
+</div>
